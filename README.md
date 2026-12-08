@@ -1,5 +1,8 @@
 # 墨菲 3.7 寸墨水屏阅读器固件
 
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm_Noncommercial_1.0.0-red.svg)](LICENSE)
+[![禁止商用](https://img.shields.io/badge/%E7%A6%81%E6%AD%A2%E5%95%86%E7%94%A8-No%20Commercial-red.svg)](LICENSE)
+
 ESP32-S3 墨菲 3.7 寸（240×416）墨水屏阅读器的固件，通过 WiFi 连接局域网里的
 [legado](https://github.com/gedoor/legado) 阅读服务，**自动追更章节**、翻页阅读。
 
