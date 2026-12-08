@@ -1,0 +1,45 @@
+# 禁止商用许可 / Non-Commercial License
+
+版权所有 (c) 2026 zzzyygh
+Copyright (c) 2026 zzzyygh. All rights reserved.
+
+## 中文
+
+本固件（含二进制镜像、源代码及相关文档）**仅允许非商业性使用**。
+
+### 允许
+
+- 个人免费烧录、使用、修改本固件
+- 在非商业项目、教学、研究中引用或参考，需注明来源与本许可
+- 在非商业前提下分享未修改的原始固件包（需保留本许可文件）
+
+### 禁止
+
+- 将本固件（含修改版）烧录到设备后出售、出租或以任何形式获利
+- 预装本固件销售硬件，或作为整机销售的卖点
+- 以本固件为基础提供付费服务（含代烧录、收费刷机、付费支持）
+- 将本固件或其代码集成进商业产品或商业分发渠道
+- 未经书面许可，再分发修改版本用于任何商业目的
+
+商业授权请联系作者。
+
+## English (Summary)
+
+This firmware (binary images, source code and documentation) is for
+**NON-COMMERCIAL USE ONLY**.
+
+Permitted: personal use, modification, non-commercial sharing with attribution.
+
+Prohibited: selling or renting devices flashed with this firmware, pre-loading it
+on hardware for sale, paid services built on it, or any integration into
+commercial products. Commercial licensing requires written permission from the
+author.
+
+## 免责
+
+本软件按"现状"提供，不提供任何明示或暗示的担保。使用本固件造成的设备损坏、
+数据丢失或其他损失，作者不承担责任。
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT
+SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+FROM THE USE OF THIS SOFTWARE.
